@@ -2,6 +2,6 @@
 
 Hola mundo
 
-### Más información
+### Further information
 
-[Contácto](https://github.com/kahlito/avengers-curso/wiki/Contact)
+[Contact](https://github.com/kahlito/avengers-curso/wiki/Contact)
